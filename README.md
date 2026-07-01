@@ -173,11 +173,3 @@ La forma tradicional requiere 7 líneas para crear una matriz de 2 filas por 3 c
 | 3 | `ejercicio_3.java` | For con múltiples variables | `for (int i=0, j=n; i<j; i++, j--)` |
 | 4 | `ejercicio4.java` | Switch con fall-through agrupado | `case 6: case 7: ... break;` |
 | 5 | `ejercicio_5.java` | Matrices con llaves anidadas | `int[][] m = {{1,2,3},{4,5,6}};` |
-
-
-### Observaciones Finales
-
-- Los ejercicios 1, 2 y 5 no imprimen nada en consola: su objetivo es únicamente mostrar la comparación entre la sintaxis tradicional y la abreviada al declarar/inicializar variables, arreglos y matrices.
-- Los ejercicios 3 y 4 sí generan salida por consola, ya que involucran recorridos y condicionales que producen resultados visibles.
-- Se recomienda descomentar la sección "Forma tradicional" de cada archivo y ejecutarla por separado (comentando la forma abreviada) para verificar que ambas producen el mismo resultado.
-- El archivo `ejercicio4.java` tiene una inconsistencia de nombre respecto a los demás (no lleva guion bajo antes del número); se recomienda renombrarlo a `ejercicio_4.java` para mantener la convención de nombres del resto del proyecto.
